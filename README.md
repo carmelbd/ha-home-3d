@@ -193,6 +193,8 @@ type: custom:home-3d-card
 wall: true
 ```
 
+**Sizes:** ⚙ Settings has a separate size for the clock, the weather and the scene buttons (Tiny to Huge). **🔽 Make clock, weather & buttons smaller** sets them all to Small, which suits an iPad.
+
 **Styles:** ⚙ Settings → 🎨 Style changes the whole look of the wall display: Northern lights, Apple, Liquid glass, Midnight gold, Neon, Nordic or Classic. For a style on one card only, add `wall_theme: glass` (or `aurora`, `apple`, `midnight`, `neon`, `nordic`).
 
 To keep a wall tablet in the wall display for good, use `wall: lock`. It always opens there and ✕ Exit is hidden. You can also lock one device from **⚙ Settings → Lock this screen on the wall display**. While the wall display is on, finger drags stay inside the house, so they can't scroll Home Assistant behind it or swipe to another page.

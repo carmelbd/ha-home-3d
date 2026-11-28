@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.15.1 (2026-11-28): Smaller clock, weather and buttons
+
+- **📐 Separate sizes on the wall display.** ⚙ Settings now has **Clock size**, **Weather size** and **Scene buttons & info size**, each from Tiny to Huge. Weather and scenes can also stay "Like the clock". On a tablet they no longer have to look big next to the house.
+- **🔽 One tap to make them smaller.** ⚙ Settings → **Make clock, weather & buttons smaller** sets all of them to Small in one go.
+- **Fixed:** with a wall style on, some buttons in ⚙ Settings didn't respond.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.15.0 (2026-11-28): Styles for the wall display, sharp 3D again
 
 - **🎨 Styles for the wall display.** ⚙ Settings → 🎨 Style, with the same looks as the Rooms dashboard: **Northern lights**, **Apple**, **Liquid glass**, **Midnight gold**, **Neon**, **Nordic** or **Classic**. The background, the moving sky behind the house, the clock, weather, scene buttons and the button bar all change with it. It's saved in the design, so every wall screen gets it. The card option `wall_theme: aurora` (or `apple`, `glass`, `midnight`, `neon`, `nordic`) gives one card its own style.
