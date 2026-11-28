@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.17.0 (2026-11-28): Dashboard in Hebrew or English
+
+- **🌐 עברית / English in one tap.** The **🌐** button on the Rooms dashboard (and on the wall display's button bar) switches the dashboard text between English and Hebrew:
+  - the buttons, headings and device states (On, Off, Cool, Open…)
+  - the weather and the date
+  - the 3D buttons, the room names in 3D, and the floor tabs
+  - Hebrew turns the layout right-to-left.
+- **Room, device and scene names are translated too** when they're made of common words ("Master bedroom" → חדר שינה הורים, "Kitchen light" → תאורת מטבח, "Bathroom 2" → חדר רחצה 2). Names it doesn't know, like people's names or brands, stay as you wrote them. Names already in Hebrew are left alone.
+- Each device remembers its own choice. The card option `language: he` (or `en`) sets the starting language for a card.
+- The design editor itself stays in English.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.16.1 (2026-11-28): Rooms with the same name share a card
 
 - **Rooms with the same name join together on the Rooms dashboard.** Give two rooms the same name, for example a kitchen drawn as two rectangles, and they show as one card: one name, the area added up, and all their devices. The room's 💡 button switches all of their lights. Capitals and extra spaces don't matter. Rename one to split them apart again. 2D and 3D don't change.
