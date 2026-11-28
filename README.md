@@ -8,6 +8,7 @@ Draw your home, walk around it in 3D, and control your real devices from the pla
 
 **Now on HACS!** [Install with HACS](#install-with-hacs-about-2-minutes) and future updates arrive as one click. **Already installed by hand?** See [Updating](#updating-to-a-new-version). Your design is kept.
 
+- **⚡ Smoother 3D on tablets (1.14.2).** Moving the house on an iPad follows your finger instead of lagging and getting stuck. A slow device lowers its resolution a step by itself and remembers it.
 - **🔒 Steady wall display (1.14.1).** On an iPad, dragging the 3D house no longer jumps to another screen, and a pinch no longer switches a device. ⚙ Settings → **Lock this screen on the wall display** keeps a wall tablet in the wall display, with ✕ Exit hidden. The card option `wall: lock` does the same.
 - **🎨 Dashboard styles (1.14.0).** Give the Rooms dashboard a look: **Northern lights** (moving aurora in a night sky), **Apple** (clean, like the Home app, follows light/dark mode), **Liquid glass** (frosted glass cards over moving color), **Midnight gold**, **Neon** and **Nordic**, or keep **Classic**. Rooms → ✏️ Customize → 🎨 Style. The choice is saved with the design, so every screen shows it. A card can use its own style with `rooms_theme: aurora` (or `apple`, `glass`, `midnight`, `neon`, `nordic`).
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.14.2 (2026-11-28): Smoother 3D on tablets
+
+- **Fixed: moving the 3D house on an iPad was slow and got stuck.** A tablet sends finger moves up to 120 times a second, and the house was redrawn for every one, so drawing fell behind your finger. Now it draws at most once per screen frame, so the house follows your finger right away.
+- **Live updates no longer cause hiccups.** When a device changes in Home Assistant, the 3D view updates without resetting the drawing surface.
+- **Adjusts itself to slower devices.** If a device still can't keep up while you move the house, it lowers its drawing resolution one step and remembers that on that device. A fast computer stays sharp.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). In the app: Settings → Companion App → Debugging → Reset frontend cache, then reopen the app.
+
 ## 1.14.1 (2026-11-17): Wall display stays put on iPad
 
 - **Fixed: dragging in 3D on an iPad jumped to another screen.** On the wall display, finger drags and pinches now stay inside the house. They no longer scroll Home Assistant behind it, start the app's pull-to-refresh or swipe back to another page. The Rooms dashboard still scrolls normally.
