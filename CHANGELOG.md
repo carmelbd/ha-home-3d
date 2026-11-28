@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.16.1 (2026-11-28): Rooms with the same name share a card
+
+- **Rooms with the same name join together on the Rooms dashboard.** Give two rooms the same name, for example a kitchen drawn as two rectangles, and they show as one card: one name, the area added up, and all their devices. The room's 💡 button switches all of their lights. Capitals and extra spaces don't matter. Rename one to split them apart again. 2D and 3D don't change.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.16.0 (2026-11-28): Wall-to-wall bathtub and laundry basket
 
 - **🛁 Bathtub wall to wall.** A built-in bathtub with a tiled front, a tap and a shower on the wall, and a glass panel or shower curtain. Choose the side for the tap and the colour of the front tiles. Select it and tap **↔ Fit wall to wall** to stretch it between the two walls of the room, whichever way it's turned.
