@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.17.1 (2026-11-28): Hebrew names in English, readable wall bar
+
+- **Fixed: names written in Hebrew stayed in Hebrew in English mode.** Once you pick a language with 🌐, names made of common Hebrew words switch to English too ("תאורת מרפסת" → Balcony light, "תריס ראשי" → Main shutter, "טלוויזיה" → TV). Names with people's names stay as written. If you never press 🌐, nothing changes.
+- **Fixed: the button bar on the wall display was dark text on a dark background** with the Northern lights, Midnight gold and Neon styles. The text now follows the style.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.17.0 (2026-11-28): Dashboard in Hebrew or English
 
 - **🌐 עברית / English in one tap.** The **🌐** button on the Rooms dashboard (and on the wall display's button bar) switches the dashboard text between English and Hebrew:
