@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.15.0 (2026-11-28): Styles for the wall display, sharp 3D again
+
+- **🎨 Styles for the wall display.** ⚙ Settings → 🎨 Style, with the same looks as the Rooms dashboard: **Northern lights**, **Apple**, **Liquid glass**, **Midnight gold**, **Neon**, **Nordic** or **Classic**. The background, the moving sky behind the house, the clock, weather, scene buttons and the button bar all change with it. It's saved in the design, so every wall screen gets it. The card option `wall_theme: aurora` (or `apple`, `glass`, `midnight`, `neon`, `nordic`) gives one card its own style.
+- **Fixed: the 3D house looked less sharp after 1.14.2.** The house is always drawn at full sharpness when it's still. A device that's too slow draws lighter only while you move the house, then it's sharp again as soon as you let go.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.14.2 (2026-11-28): Smoother 3D on tablets
 
 - **Fixed: moving the 3D house on an iPad was slow and got stuck.** A tablet sends finger moves up to 120 times a second, and the house was redrawn for every one, so drawing fell behind your finger. Now it draws at most once per screen frame, so the house follows your finger right away.
