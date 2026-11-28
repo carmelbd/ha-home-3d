@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.16.0 (2026-11-28): Wall-to-wall bathtub and laundry basket
+
+- **🛁 Bathtub wall to wall.** A built-in bathtub with a tiled front, a tap and a shower on the wall, and a glass panel or shower curtain. Choose the side for the tap and the colour of the front tiles. Select it and tap **↔ Fit wall to wall** to stretch it between the two walls of the room, whichever way it's turned.
+- **🧺 Laundry basket.** Woven wicker, fabric or plastic, square or round, open with clothes inside or with a lid, in any colour.
+
+Both are in **Kitchen & bath** (search "bath" or "laundry").
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.15.1 (2026-11-28): Smaller clock, weather and buttons
 
 - **📐 Separate sizes on the wall display.** ⚙ Settings now has **Clock size**, **Weather size** and **Scene buttons & info size**, each from Tiny to Huge. Weather and scenes can also stay "Like the clock". On a tablet they no longer have to look big next to the house.

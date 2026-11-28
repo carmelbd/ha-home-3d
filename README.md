@@ -8,6 +8,7 @@ Draw your home, walk around it in 3D, and control your real devices from the pla
 
 **Now on HACS!** [Install with HACS](#install-with-hacs-about-2-minutes) and future updates arrive as one click. **Already installed by hand?** See [Updating](#updating-to-a-new-version). Your design is kept.
 
+- **🛁 Wall-to-wall bathtub and laundry basket (1.16.0).** A built-in bathtub with a tiled front, a tap, a shower and a glass panel or curtain. **↔ Fit wall to wall** stretches it across the bathroom in one tap. There's also a laundry basket: wicker, fabric or plastic, open with clothes or with a lid.
 - **🎨 Wall display styles (1.15.0).** The wall display gets the same looks as the Rooms dashboard: Northern lights, Apple, Liquid glass, Midnight gold, Neon and Nordic. Pick one in ⚙ Settings → 🎨 Style, or give a card `wall_theme: aurora`. The 3D house is sharp again when it's still.
 
 ![Wall display in the Northern lights style](screenshots/wall-style-aurora.jpg)
