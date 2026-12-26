@@ -8,6 +8,10 @@ Draw your home, walk around it in 3D, and control your real devices from the pla
 
 **Now on HACS!** [Install with HACS](#install-with-hacs-about-2-minutes) and future updates arrive as one click. **Already installed by hand?** See [Updating](#updating-to-a-new-version). Your design is kept.
 
+- **📸 Render (1.19.0).** When the 3D view stands still, it turns into a photo-quality render within a few seconds: soft shadows, light from the whole sky, lamps casting shadows and glowing. Device icons stay live on top. **📸 Save photo** in the room panel saves it as a picture.
+
+![Render: the bedroom at night with the lamps on](screenshots/render-night.jpg)
+
 - **🎯 Room focus (1.18.0).** In 3D, pick a room from the **▦ Rooms** list, or tap it on the dashboard:
   - The camera flies to the room at the best angle, with the rest of the house cut away like a doll's house.
   - A panel beside it lets you switch everything in that room.

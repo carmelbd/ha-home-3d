@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.19.0 (2026-12-26): 📸 Render, photo quality in 3D
+
+- **The 3D view turns into a photo when it stands still.** Stop turning the house, and over a few seconds the picture is drawn again and again and blended into a render:
+  - **Soft shadows**, like real sunlight rather than sharp cut-outs.
+  - **Light from the whole sky**, so corners, the space under the bed and the area behind furniture get naturally darker.
+  - **Lamps cast real shadows** in a focused room: chairs, beds and walls throw shadows from the lamp light.
+  - **A soft glow** around lamps that are on, and smooth edges everywhere.
+- A thin line at the bottom shows the progress. Move the house and it's live again straight away, then it renders again when you stop.
+- **Device icons stay live on top**, so you can still tap and switch everything while the photo shows.
+- **📸 Save photo** in the room panel saves the finished render as a picture, without the icons.
+- **📸 Render** in the 3D bar turns it on or off (this device). It's on by default.
+- Best look: focus a room, turn on 🌙 Night and the lights.
+- A slow device stops a little earlier, after about 8 seconds. Your design doesn't change.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.18.1 (2026-12-26): Room focus looks like a model
 
 - **No more sliced edges.** Once the camera arrives, the room is drawn on its own, like an architect's model: its floor, its walls, its furniture and its devices, with clean edges all round. Pieces of the neighbouring rooms no longer show cut through at the sides. The two walls on your side stay open, and swap as you walk around the room.
