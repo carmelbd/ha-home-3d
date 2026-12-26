@@ -2480,7 +2480,7 @@ function phSave(){if(!PHO.n||!V.r)return;const r=V.r,cv=r.domElement,ac=r.autoCl
   if(dark){const g=x.createRadialGradient(c2.width/2,c2.height*.45,0,c2.width/2,c2.height*.45,Math.max(c2.width,c2.height)*.75);g.addColorStop(0,'#2a303b');g.addColorStop(1,'#0b0e13');x.fillStyle=g}else x.fillStyle=ui.night?'#070a10':curP().bg;
   x.fillRect(0,0,c2.width,c2.height);x.drawImage(cv,0,0);draw3D();
   const e=rfRoom(),nm=(e?TN(e.r.name||ROOM_LABEL[e.r.type]||'room'):TN(cur().name||'home')).replace(/[\\/:*?"<>|]+/g,'').trim()||'home';
-  c2.toBlob(bl=>{if(!bl)return;const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=nm+'.jpg';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)},'image/jpeg',.93)}
+  c2.toBlob(async bl=>{if(!bl)return;try{if(typeof claudeSave==='function'&&await claudeSave(nm+'.jpg',bl))return}catch(e){}const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=nm+'.jpg';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)},'image/jpeg',.93)}
 /* ---------- dashboard language: English / עברית (Rooms dashboard and wall display) ---------- */
 const HE={'Customize the dashboard':'התאמת הדשבורד','Done':'סיום',"Tap a device or a room's 👁 to hide or show it. Hidden ones are faded here and left out of the dashboard.":'הקישו על מכשיר או על 👁 של חדר כדי להסתיר או להציג אותו. מוסתרים נראים כאן חיוורים ולא יופיעו בדשבורד.',
   '"Lights on" button at the top':'כפתור "אורות דולקים" למעלה','Number of devices':'מספר המכשירים','List of rooms without devices':'רשימת חדרים בלי מכשירים','Cameras':'מצלמות','Style':'סגנון',
