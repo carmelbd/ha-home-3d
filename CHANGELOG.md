@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.18.0 (2026-12-26): Room focus in 3D
+
+- **Tap a room and the 3D view flies to it.** In 3D there's now a **▦ Rooms** list on the left. Pick a room, or on the dashboard tap a room's floor or furniture in 3D:
+  - The camera swings to the room's corner and looks down at the angle that shows the whole room as large as possible.
+  - The rest of the house is cut away. The two walls facing you open like a doll's house, and the far walls stay full height.
+  - The shadows get sharper, because the sun's shadow covers only that room.
+  - Device markers get smaller and quieter, so the room itself stands out.
+- **A panel shows the room's devices.** Switch them from the panel, or turn all the room's 💡 lights on or off with one button. Temperature and humidity show at the top.
+- **The room is never hidden under text.** The room fits into the free part of the screen: clear of the list, the panel, the bottom bar, and on the wall display the clock, weather, scenes and cameras.
+- When you turn the room yourself, the walls on your side open and close as you go around.
+- **🏠 Whole floor**, **✕** or **Esc** fly back to the whole floor. The ▦ Rooms heading folds the list away.
+- On a phone, the list becomes a strip at the top and the panel a sheet at the bottom.
+- Your design doesn't change.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.17.1 (2026-11-28): Hebrew names in English, readable wall bar
 
 - **Fixed: names written in Hebrew stayed in Hebrew in English mode.** Once you pick a language with 🌐, names made of common Hebrew words switch to English too ("תאורת מרפסת" → Balcony light, "תריס ראשי" → Main shutter, "טלוויזיה" → TV). Names with people's names stay as written. If you never press 🌐, nothing changes.

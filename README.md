@@ -8,6 +8,14 @@ Draw your home, walk around it in 3D, and control your real devices from the pla
 
 **Now on HACS!** [Install with HACS](#install-with-hacs-about-2-minutes) and future updates arrive as one click. **Already installed by hand?** See [Updating](#updating-to-a-new-version). Your design is kept.
 
+- **🎯 Room focus (1.18.0).** In 3D, pick a room from the **▦ Rooms** list, or tap it on the dashboard:
+  - The camera flies to the room at the best angle, with the rest of the house cut away like a doll's house.
+  - A panel beside it lets you switch everything in that room.
+  - The room always fits clear of the clock, the weather and the panels.
+
+![Room focus: the bedroom with its device panel](screenshots/room-focus.jpg)
+![Room focus on the wall display](screenshots/room-focus-wall.jpg)
+
 - **🌐 Hebrew or English (1.17.0).** One tap on **🌐** switches the Rooms dashboard and the wall display between English and Hebrew (right-to-left), including the weather, the date and common room and device names. The card option `language: he` starts a card in Hebrew.
 - **🔗 Same name, one card (1.16.1).** Rooms with the same name show as one card on the Rooms dashboard, with their devices and area together.
 - **🛁 Wall-to-wall bathtub and laundry basket (1.16.0).** A built-in bathtub with a tiled front, a tap, a shower and a glass panel or curtain. **↔ Fit wall to wall** stretches it across the bathroom in one tap. There's also a laundry basket: wicker, fabric or plastic, open with clothes or with a lid.
