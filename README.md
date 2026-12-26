@@ -8,6 +8,10 @@ Draw your home, walk around it in 3D, and control your real devices from the pla
 
 **Now on HACS!** [Install with HACS](#install-with-hacs-about-2-minutes) and future updates arrive as one click. **Already installed by hand?** See [Updating](#updating-to-a-new-version). Your design is kept.
 
+- **Photo-like rooms (1.21.0).** A view of the city in the windows (lit windows at night), a warm evening mood, sofas with cushions, woven rugs, curtains with folds and glowing device dots. Each room's render is kept on the device and shows at once next time.
+
+![The living room in the evening](screenshots/evening-living.jpg)
+
 - **Fixed angle, tap a room (1.20.0).** By default the 3D view stays at one angle: tap a room and it fades to a still, rendered picture of that room. Turning and zooming is now the **⋯ → 🔄 Free 3D** setting.
 
 ![Fixed angle: tap a room to see it](screenshots/fixed-angle.jpg)

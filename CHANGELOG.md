@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.21.0 (2026-12-26): Photo-like rooms, free
+
+- **A long, high-quality render that's kept.** At the fixed angle, each room renders for longer (up to about 45 seconds, already good after 2), and the finished picture is saved on the device. The next time you open the same room, with the same lights, it shows at once. The last 24 pictures are kept.
+- **A view in the windows.** In a room, the windows and glass doors look out on a city skyline: lit windows at night, sky and trees by day. The glass is clearer so the view shows through.
+- **Evening mood.** At 🌙 Night the render gets a warm evening colour grade, and LED strips glow in their own colour.
+- **More detailed furniture:**
+  - Sofas and armchairs have soft rounded cushions, back cushions, legs and throw pillows. The corner sofa gets pillows too.
+  - Rugs are woven, with a border.
+  - Curtains hang in smooth folds.
+- **Glowing dots.** Inside a room, devices show as small glowing dots with their icon. The room's name and the circles on the floor are hidden there, because the panel already shows them.
+- A touch on the screen pauses the render for a moment, so buttons answer at once.
+- Your design doesn't change.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.20.0 (2026-12-26): Fixed angle by default, tap a room for its picture
 
 - **The 3D view no longer turns or zooms by default.** The house is shown from one fixed angle, and nothing moves under your finger. That's much lighter on a tablet, and the picture becomes a 📸 render within a few seconds and stays.
