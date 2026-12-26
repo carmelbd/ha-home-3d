@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.18.1 (2026-12-26): Room focus looks like a model
+
+- **No more sliced edges.** Once the camera arrives, the room is drawn on its own, like an architect's model: its floor, its walls, its furniture and its devices, with clean edges all round. Pieces of the neighbouring rooms no longer show cut through at the sides. The two walls on your side stay open, and swap as you walk around the room.
+- **More atmosphere:**
+  - The room sits on a dark studio backdrop, with the list and panel in dark glass to match.
+  - The sunlight is warmer and softer.
+  - Lamps that are on glow like they do in a photo. The glow stays inside the room.
+  - For the evening look, add 🌙 Night and turn the lights on. ✨ HD adds soft shading in the corners.
+- On a narrow screen, the room list stays above the 3D buttons.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.18.0 (2026-12-26): Room focus in 3D
 
 - **Tap a room and the 3D view flies to it.** In 3D there's now a **▦ Rooms** list on the left. Pick a room, or on the dashboard tap a room's floor or furniture in 3D:

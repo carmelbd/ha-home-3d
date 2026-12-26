@@ -12,6 +12,7 @@ Draw your home, walk around it in 3D, and control your real devices from the pla
   - The camera flies to the room at the best angle, with the rest of the house cut away like a doll's house.
   - A panel beside it lets you switch everything in that room.
   - The room always fits clear of the clock, the weather and the panels.
+  - The room stands on its own like a model, on a dark backdrop, with lit lamps glowing (1.18.1).
 
 ![Room focus: the bedroom with its device panel](screenshots/room-focus.jpg)
 ![Room focus on the wall display](screenshots/room-focus-wall.jpg)
