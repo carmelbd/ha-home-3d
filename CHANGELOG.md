@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.20.0 (2026-12-26): Fixed angle by default, tap a room for its picture
+
+- **The 3D view no longer turns or zooms by default.** The house is shown from one fixed angle, and nothing moves under your finger. That's much lighter on a tablet, and the picture becomes a 📸 render within a few seconds and stays.
+- **Tap a room** (on the house or in the ▦ Rooms list) and it fades to that room, on its own, at the corner angle that shows it best. There's no camera flight, just a quick fade.
+- **✕**, **Esc** or **🏠 Whole floor** fade back to the whole floor.
+- **Free 3D is a setting.** In the editor: **⋯ → 🔄 Free 3D**. When it's on, you can turn and zoom like before, and the camera flies between rooms. The setting is saved in the design, so it applies to every screen.
+- The hint at the top now says "Tap a room to see it".
+- The wall display only turns the house slowly when Free 3D is on.
+- On a phone, the room strip scrolls to the selected room.
+
+**To get it:** HACS → Home 3D → Update, then reload (Ctrl/Cmd+Shift+R). On a phone or tablet, close the Home Assistant app completely and open it again.
+
 ## 1.19.0 (2026-12-26): 📸 Render, photo quality in 3D
 
 - **The 3D view turns into a photo when it stands still.** Stop turning the house, and over a few seconds the picture is drawn again and again and blended into a render:
