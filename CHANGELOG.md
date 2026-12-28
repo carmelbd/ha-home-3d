@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.22.1 (2026-12-28): Room pictures, three ways
+
+- **⋯ → 🖼️ Room pictures** now has three choices (tap to cycle):
+  - **off**: the 3D house as before.
+  - **from the list**: the house stays as it is (turn, zoom, tap a light), and a room list sits beside it. Pick a room in the list to see it up close; **Whole floor** brings you back.
+  - **list + tap a room**: as above, and tapping a room on the house opens it too.
+
 ## 1.22.0 (2026-12-28): Room pictures as an option
 
 The 3D view is back to how it was in 1.17: turn and zoom freely, tap a light to switch it. Tapping a room does nothing unless you turn on the new setting.
