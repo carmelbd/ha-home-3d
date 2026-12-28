@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.22.0 (2026-12-28): Room pictures as an option
+
+The 3D view is back to how it was in 1.17: turn and zoom freely, tap a light to switch it. Tapping a room does nothing unless you turn on the new setting.
+
+- **🖼️ Room pictures (off by default).** In the editor: **⋯ → 🖼️ Room pictures**. When it's on:
+  - A room list appears beside the 3D view. Tap a room (in the list or on the house) and it fades to a close view of that room, from the angle that shows it best (the TV and sofa face you).
+  - Devices are round cyan dots. Tap a dot for a small control: on/off, brightness, and for shutters Open / Stop / Close and a position slider. Hold a dot to drag it somewhere else.
+  - Shutters roll up and down on the windows, in the room and on the whole floor.
+  - Doors are hidden inside a room, and tall wardrobes or bookshelves on the open side turn see-through.
+  - Rooms get a rug, plants, a lamp and framed art for the picture only (nothing is added to your design).
+  - **✏️** in the room list hides rooms you don't want in it.
+  - Windows that look into another room show the inside of the house instead of a city view.
+  - Switching a light fades smoothly with no flash.
+- **📸 Render is off by default.** It made turning the house stick. It's still there as a button if you want it.
+- The setting is saved in the design, so it applies to every screen.
+
 ## 1.21.0 (2026-12-26): Photo-like rooms, free
 
 - **A long, high-quality render that's kept.** At the fixed angle, each room renders for longer (up to about 45 seconds, already good after 2), and the finished picture is saved on the device. The next time you open the same room, with the same lights, it shows at once. The last 24 pictures are kept.
